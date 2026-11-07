@@ -4,5 +4,6 @@ try:
     N = int(input("Введите количество секунд с начала суток (N): "))
     seconds_since_last_hour = N % 3600
     print("С начала последнего часа прошло:", seconds_since_last_hour, "секунд")
+    break
 except ValueError:
     print("Ошибка: пожалуйста, введите целое число.")
