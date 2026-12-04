@@ -1,1 +1,22 @@
+"""Дана строка, состоящая из русских слов, разделенных пробелами (одним или
+несколькими). Найти количество слов в строке."""
+while True:
+    try:
+        stroka = input("Введите строку: ")
 
+        if stroka == "":
+            raise ValueError
+
+        count = 0
+        for i in range(len(stroka)):
+            if stroka[i].isdigit():
+                raise ValueError
+
+            if stroka[i] != " " and (i == 0 or stroka[i - 1] == " "):
+                count += 1
+
+        print("Количество слов:", count)
+        break
+
+    except ValueError:
+        print("Ошибка! Строка не должна быть пустой или содержать цифры. Попробуйте снова.")
