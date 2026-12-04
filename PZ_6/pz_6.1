@@ -1,1 +1,18 @@
-
+"""Дан список A размера N. Найти минимальный элемент из его элементов с четными
+номерами: A2, A4, A6, ... . """
+while True:
+    try:
+        n = int(input("введите размер списка N (целое число >= 2): "))
+        if n < 2:
+            print("для поиска среди элементов нужно миниммум 2.")
+            continue
+        a = []
+        for i in range(n):
+            e = float(input(f"введите элемент A{i + 1}:"))
+            a.append(e)
+        elem = a[1::2]
+        min_elem = min(elem)
+        print("минимальный элемент: ", min_elem)
+        break
+    except ValueError:
+        print("ошибка: введите число: ")
